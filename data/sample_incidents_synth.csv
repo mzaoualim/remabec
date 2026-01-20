@@ -1,0 +1,501 @@
+incident_id,incident_date,site,hazard_type,severity,root_cause,capa_status,area,action_owner,notes,capa_due_date
+INC-100000,2025-09-27,Parent,Véhicule,Medical,Environnement,Closed,Scierie,Qualité,,2025-10-07
+INC-100001,2025-11-04,Parent,Énergie (LOTO),Medical,Environnement,Closed,Expédition,HSE,,2025-12-04
+INC-100002,2025-10-28,Rivière-aux-Rats,Énergie (LOTO),First aid,Formation,Closed,Maintenance,Maintenance,,
+INC-100003,2025-10-03,Rivière-aux-Rats,Véhicule,Near miss,Facteurs humains,Closed,Expédition,Superviseur,,
+INC-100004,2025-11-10,Parent,Manutention,Near miss,Supervision,Open,Scierie,HSE,,2025-11-30
+INC-100005,2025-10-17,La Tuque,Véhicule,Near miss,Procédure,Open,—,HSE,,2025-10-24
+INC-100006,2025-10-10,Rivière-aux-Rats,Véhicule,Near miss,Procédure,In progress,Yard,Maintenance,,2025-11-22
+INC-100007,2025-12-22,La Tuque,Glissade,Near miss,Formation,Open,Scierie,HSE,,2026-01-22
+INC-100008,2026-01-12,La Tuque,Machine guarding,Near miss,Formation,Closed,Yard,RH,,
+INC-100009,2025-12-13,Parent,Machine guarding,Medical,Formation,Open,Yard,Superviseur,,2026-01-13
+INC-100010,2025-12-15,Shawinigan,Manutention,Medical,Facteurs humains,In progress,Expédition,HSE,,2026-01-07
+INC-100011,2025-10-06,Parent,Manutention,Near miss,Formation,Open,Yard,HSE,,2025-11-16
+INC-100012,2025-10-01,Rivière-aux-Rats,Chute d'objet,Near miss,Supervision,Open,Scierie,Maintenance,,2025-10-20
+INC-100013,2026-01-18,La Tuque,Manutention,Near miss,Facteurs humains,In progress,Yard,Maintenance,,2026-02-10
+INC-100014,2025-11-20,Parent,Manutention,Near miss,Supervision,Open,Expédition,Superviseur,,2025-12-03
+INC-100015,2025-10-12,Shawinigan,Véhicule,Near miss,Supervision,Closed,Yard,Superviseur,,
+INC-100016,2026-01-03,Shawinigan,Chute d'objet,First aid,Procédure,Closed,Scierie,Superviseur,,
+INC-100017,2025-10-15,Rivière-aux-Rats,Manutention,Near miss,Facteurs humains,In progress,Expédition,Qualité,,2025-11-23
+INC-100018,2026-01-04,Shawinigan,Machine guarding,Near miss,Supervision,Closed,Maintenance,Superviseur,,
+INC-100019,2025-11-23,Parent,Manutention,Near miss,Procédure,Closed,Maintenance,RH,,2026-01-02
+INC-100020,2025-10-13,La Tuque,Véhicule,First aid,Procédure,In progress,—,Maintenance,,2025-11-11
+INC-100021,2025-12-13,La Tuque,Glissade,Near miss,Formation,Closed,Yard,Superviseur,,
+INC-100022,2025-12-09,La Tuque,Machine guarding,Near miss,Formation,Closed,Maintenance,Superviseur,,2026-01-17
+INC-100023,2025-12-16,Shawinigan,Véhicule,Near miss,Facteurs humains,Closed,Maintenance,Maintenance,,
+INC-100024,2025-10-24,Shawinigan,Glissade,Medical,Procédure,In progress,Maintenance,Superviseur,,2025-11-01
+INC-100025,2025-12-19,La Tuque,Glissade,Near miss,Supervision,Closed,Maintenance,Maintenance,,2026-01-12
+INC-100026,2025-09-22,Rivière-aux-Rats,Machine guarding,First aid,Équipement,Closed,Yard,HSE,,2025-10-29
+INC-100027,2025-11-26,La Tuque,Énergie (LOTO),Near miss,Environnement,In progress,Yard,Superviseur,,2025-12-10
+INC-100028,2025-11-22,Shawinigan,Machine guarding,Medical,Équipement,Open,Expédition,RH,,2025-12-26
+INC-100029,2025-11-19,La Tuque,Machine guarding,Near miss,Équipement,Closed,Maintenance,Superviseur,,
+INC-100030,2025-11-10,Rivière-aux-Rats,Machine guarding,Near miss,Supervision,Closed,Scierie,RH,,
+INC-100031,2025-11-13,La Tuque,Chute d'objet,Medical,Équipement,Open,Yard,Qualité,,2025-12-24
+INC-100032,2025-11-18,Rivière-aux-Rats,Véhicule,First aid,Supervision,Closed,Scierie,Superviseur,,
+INC-100033,2025-09-21,Shawinigan,Manutention,Near miss,Environnement,In progress,Yard,HSE,,2025-10-10
+INC-100034,2025-10-14,Rivière-aux-Rats,Manutention,Near miss,Équipement,Closed,Maintenance,Maintenance,,
+INC-100035,2025-10-15,Parent,Machine guarding,Lost time,Supervision,In progress,Scierie,Maintenance,,2025-11-02
+INC-100036,2025-10-26,Shawinigan,Chute d'objet,Near miss,Formation,Open,Expédition,HSE,,2025-11-04
+INC-100037,2025-11-05,Parent,Machine guarding,Near miss,Équipement,Open,Yard,RH,,2025-11-30
+INC-100038,2025-12-09,Shawinigan,Manutention,Lost time,Supervision,In progress,Scierie,Superviseur,,2025-12-26
+INC-100039,2025-09-22,Shawinigan,Véhicule,Near miss,Formation,Closed,Yard,HSE,,2025-10-16
+INC-100040,2025-11-24,Parent,Énergie (LOTO),Near miss,Supervision,Open,Expédition,HSE,,2025-12-28
+INC-100041,2025-12-24,Rivière-aux-Rats,Manutention,Near miss,Procédure,In progress,Maintenance,HSE,,2026-02-03
+INC-100042,2025-10-09,Shawinigan,Glissade,Near miss,Procédure,Closed,Yard,Maintenance,,
+INC-100043,2025-12-30,La Tuque,Manutention,Near miss,Procédure,Open,—,RH,,2026-02-05
+INC-100044,2025-10-08,La Tuque,Manutention,First aid,Environnement,In progress,Maintenance,HSE,,2025-10-25
+INC-100045,2025-11-06,Parent,Machine guarding,Near miss,Supervision,Closed,Scierie,HSE,,
+INC-100046,2026-01-05,La Tuque,Machine guarding,Near miss,Supervision,Open,Expédition,Maintenance,,2026-01-23
+INC-100047,2026-01-13,Shawinigan,Véhicule,Medical,Environnement,Closed,Scierie,Superviseur,,
+INC-100048,2025-11-26,Shawinigan,Véhicule,Medical,Environnement,Closed,Expédition,Superviseur,,2025-12-10
+INC-100049,2026-01-14,Parent,Chute d'objet,First aid,Supervision,Open,Scierie,RH,,2026-02-17
+INC-100050,2026-01-02,Parent,Véhicule,Near miss,Supervision,Closed,—,Qualité,,2026-01-09
+INC-100051,2025-11-18,Rivière-aux-Rats,Glissade,Near miss,Procédure,Closed,Yard,Qualité,,2025-12-06
+INC-100052,2025-09-24,Parent,Chute d'objet,First aid,,Closed,Maintenance,Maintenance,,
+INC-100053,2025-11-24,La Tuque,Chute d'objet,Near miss,Équipement,In progress,Scierie,HSE,,2025-12-15
+INC-100054,2025-10-13,Rivière-aux-Rats,Chute d'objet,Medical,Procédure,In progress,Scierie,HSE,,2025-10-20
+INC-100055,2025-09-30,Rivière-aux-Rats,Machine guarding,Near miss,Facteurs humains,Open,Maintenance,Superviseur,,2025-10-27
+INC-100056,2025-10-12,La Tuque,Énergie (LOTO),Near miss,Environnement,In progress,Yard,Qualité,,2025-10-29
+INC-100057,2025-11-04,Shawinigan,Chute d'objet,Near miss,Environnement,Open,Yard,HSE,,2025-11-22
+INC-100058,2025-11-27,Rivière-aux-Rats,Machine guarding,First aid,Environnement,Closed,Yard,Superviseur,,2025-12-31
+INC-100059,2025-11-18,Shawinigan,Chute d'objet,First aid,Procédure,Closed,Maintenance,Superviseur,,
+INC-100060,2025-12-18,Shawinigan,Véhicule,First aid,Supervision,In progress,Yard,Superviseur,,2026-01-16
+INC-100061,2025-11-20,Rivière-aux-Rats,Chute d'objet,Near miss,Équipement,Closed,Scierie,HSE,,2025-12-20
+INC-100062,2025-12-04,Parent,Véhicule,Lost time,Formation,In progress,Scierie,HSE,,2026-01-03
+INC-100063,2025-12-20,Parent,Chute d'objet,First aid,Environnement,In progress,Yard,HSE,,2026-01-03
+INC-100064,2025-09-21,Rivière-aux-Rats,Machine guarding,Near miss,Formation,In progress,Expédition,HSE,,2025-10-03
+INC-100065,2026-01-17,La Tuque,Manutention,Near miss,Facteurs humains,Closed,Scierie,Superviseur,,
+INC-100066,2026-01-07,La Tuque,Machine guarding,First aid,Environnement,In progress,Maintenance,Superviseur,,2026-01-24
+INC-100067,2025-12-26,Rivière-aux-Rats,Glissade,Near miss,Équipement,Closed,Maintenance,Maintenance,,2026-01-20
+INC-100068,2025-09-24,Shawinigan,Véhicule,First aid,Procédure,Closed,Expédition,Maintenance,,
+INC-100069,2025-10-27,Shawinigan,Véhicule,First aid,Formation,In progress,Scierie,Qualité,,2025-12-01
+INC-100070,2025-10-05,Shawinigan,Manutention,Near miss,Supervision,Closed,Yard,Superviseur,,2025-10-29
+INC-100071,2025-12-25,La Tuque,Chute d'objet,Medical,Supervision,Open,Scierie,RH,,2026-02-01
+INC-100072,2025-10-24,Parent,Énergie (LOTO),Near miss,Environnement,Closed,Yard,Superviseur,,2025-11-16
+INC-100073,2025-12-05,Parent,Énergie (LOTO),Near miss,Équipement,Closed,Yard,Maintenance,,
+INC-100074,2025-11-21,Rivière-aux-Rats,Manutention,Near miss,Formation,Closed,Expédition,RH,,
+INC-100075,2026-01-18,Rivière-aux-Rats,Chute d'objet,Medical,Facteurs humains,Closed,Maintenance,Superviseur,,
+INC-100076,2025-11-05,La Tuque,Manutention,Near miss,Environnement,Closed,Scierie,Superviseur,,2025-11-27
+INC-100077,2025-10-11,Rivière-aux-Rats,Glissade,First aid,Environnement,Closed,Yard,Maintenance,,
+INC-100078,2025-10-31,Rivière-aux-Rats,Manutention,Near miss,Formation,In progress,Expédition,HSE,,2025-11-27
+INC-100079,2025-12-31,Shawinigan,Machine guarding,Medical,Procédure,Closed,Scierie,Superviseur,,
+INC-100080,2025-11-15,Rivière-aux-Rats,Énergie (LOTO),Medical,Supervision,Open,Yard,HSE,,2025-11-24
+INC-100081,2025-12-17,La Tuque,Énergie (LOTO),Near miss,Formation,Open,—,HSE,,2026-01-08
+INC-100082,2025-09-25,Shawinigan,Chute d'objet,Lost time,,In progress,—,Maintenance,,2025-10-23
+INC-100083,2025-10-05,La Tuque,Machine guarding,First aid,Procédure,Closed,Expédition,Qualité,,
+INC-100084,2025-12-27,La Tuque,Chute d'objet,Near miss,Facteurs humains,Closed,Expédition,Qualité,,2026-01-06
+INC-100085,2025-11-18,Shawinigan,Énergie (LOTO),Near miss,Formation,Open,Scierie,HSE,,2025-12-10
+INC-100086,2025-09-28,Parent,Énergie (LOTO),Near miss,Facteurs humains,Closed,Scierie,HSE,,
+INC-100087,2025-10-09,Rivière-aux-Rats,Énergie (LOTO),Near miss,Formation,Open,Maintenance,Superviseur,,2025-10-27
+INC-100088,2025-10-26,La Tuque,Glissade,Near miss,Équipement,In progress,Yard,Superviseur,,2025-11-21
+INC-100089,2025-11-03,Rivière-aux-Rats,Manutention,Near miss,Équipement,Closed,Maintenance,Superviseur,,
+INC-100090,2026-01-13,Parent,Manutention,Near miss,Environnement,Closed,Yard,Maintenance,,2026-02-02
+INC-100091,2025-10-21,Shawinigan,Glissade,First aid,Formation,Closed,Yard,Maintenance,,
+INC-100092,2025-11-23,Rivière-aux-Rats,Énergie (LOTO),Medical,Équipement,In progress,Maintenance,Superviseur,,2025-12-05
+INC-100093,2026-01-08,Shawinigan,Glissade,Medical,Équipement,In progress,Scierie,Maintenance,,2026-02-12
+INC-100094,2025-12-20,Shawinigan,Machine guarding,Near miss,Environnement,Closed,Maintenance,Superviseur,,
+INC-100095,2025-11-15,Shawinigan,Glissade,First aid,Facteurs humains,In progress,Expédition,Maintenance,,2025-12-28
+INC-100096,2025-10-23,La Tuque,Chute d'objet,Near miss,Équipement,Closed,Expédition,Qualité,,2025-11-26
+INC-100097,2025-11-19,Shawinigan,Manutention,Near miss,Procédure,Closed,Maintenance,Qualité,,
+INC-100098,2025-11-06,Rivière-aux-Rats,Manutention,Lost time,Formation,In progress,Expédition,Qualité,,2025-11-30
+INC-100099,2025-10-06,Parent,Véhicule,Near miss,Procédure,Closed,Maintenance,RH,,2025-11-10
+INC-100100,2025-10-28,Parent,Énergie (LOTO),Medical,Environnement,In progress,Expédition,HSE,,2025-11-15
+INC-100101,2025-12-06,Rivière-aux-Rats,Manutention,First aid,Facteurs humains,Closed,Expédition,Superviseur,,
+INC-100102,2025-11-02,La Tuque,Machine guarding,Near miss,Formation,Closed,Yard,Maintenance,,
+INC-100103,2025-11-08,La Tuque,Chute d'objet,First aid,Environnement,In progress,Scierie,HSE,,2025-12-06
+INC-100104,2026-01-06,Shawinigan,Chute d'objet,Near miss,Équipement,Closed,Scierie,Maintenance,,
+INC-100105,2026-01-11,Shawinigan,Machine guarding,Medical,Équipement,Closed,Scierie,HSE,,2026-02-14
+INC-100106,2025-10-31,Rivière-aux-Rats,Machine guarding,Near miss,Supervision,Closed,Yard,HSE,,
+INC-100107,2025-12-03,Shawinigan,Véhicule,Near miss,Formation,Open,Expédition,Superviseur,,2026-01-10
+INC-100108,2025-11-08,Parent,Énergie (LOTO),First aid,Environnement,Closed,Yard,HSE,,
+INC-100109,2025-12-11,Rivière-aux-Rats,Machine guarding,Near miss,Environnement,Closed,Yard,Superviseur,,
+INC-100110,2025-12-22,La Tuque,Énergie (LOTO),Near miss,Supervision,Open,Expédition,HSE,,2026-01-03
+INC-100111,2025-12-31,Parent,Manutention,Near miss,Formation,Closed,Yard,RH,,
+INC-100112,2025-12-04,La Tuque,Énergie (LOTO),Near miss,Supervision,Closed,Scierie,Superviseur,,2026-01-03
+INC-100113,2025-10-13,Parent,Véhicule,Near miss,,Open,—,Superviseur,,2025-10-28
+INC-100114,2025-12-01,Parent,Chute d'objet,First aid,Équipement,Closed,Expédition,RH,,2026-01-07
+INC-100115,2025-12-04,Parent,Manutention,Medical,Facteurs humains,In progress,Scierie,Superviseur,,2026-01-02
+INC-100116,2025-11-10,Parent,Machine guarding,Near miss,Environnement,Closed,Yard,HSE,,2025-12-09
+INC-100117,2025-09-23,La Tuque,Chute d'objet,First aid,Formation,Closed,Scierie,HSE,,2025-10-08
+INC-100118,2025-12-02,Parent,Manutention,Lost time,Supervision,Closed,—,Maintenance,,
+INC-100119,2025-11-09,Shawinigan,Manutention,Near miss,Procédure,Open,Expédition,HSE,,2025-11-17
+INC-100120,2025-11-27,Parent,Machine guarding,First aid,Procédure,Closed,Yard,HSE,,
+INC-100121,2025-11-07,Rivière-aux-Rats,Machine guarding,Near miss,Supervision,Closed,Maintenance,Maintenance,,2025-12-19
+INC-100122,2025-11-26,La Tuque,Énergie (LOTO),Medical,Facteurs humains,Closed,Scierie,Superviseur,,2025-12-11
+INC-100123,2025-11-03,Parent,Machine guarding,First aid,Formation,In progress,Maintenance,HSE,,2025-12-03
+INC-100124,2025-11-14,Shawinigan,Manutention,Medical,Supervision,Closed,Scierie,Superviseur,,
+INC-100125,2025-10-29,Rivière-aux-Rats,Chute d'objet,First aid,Environnement,Closed,Yard,Maintenance,,
+INC-100126,2025-09-26,La Tuque,Manutention,Medical,Formation,In progress,Yard,HSE,,2025-10-15
+INC-100127,2025-12-31,Rivière-aux-Rats,Chute d'objet,Near miss,Supervision,In progress,Scierie,HSE,,2026-01-30
+INC-100128,2025-11-12,Shawinigan,Glissade,First aid,Supervision,In progress,Expédition,Superviseur,,2025-12-23
+INC-100129,2025-11-27,Parent,Chute d'objet,Near miss,Facteurs humains,Open,Expédition,RH,,2025-12-11
+INC-100130,2025-12-07,La Tuque,Glissade,Near miss,Environnement,Open,Maintenance,HSE,,2026-01-16
+INC-100131,2025-12-21,Shawinigan,Énergie (LOTO),Near miss,Supervision,In progress,Maintenance,Superviseur,,2026-01-24
+INC-100132,2026-01-12,Parent,Chute d'objet,First aid,Facteurs humains,Open,Yard,HSE,,2026-02-04
+INC-100133,2025-12-01,Shawinigan,Machine guarding,First aid,Équipement,Closed,Scierie,Maintenance,,
+INC-100134,2025-10-11,Parent,Manutention,Medical,Facteurs humains,In progress,Expédition,RH,,2025-11-24
+INC-100135,2026-01-07,Parent,Glissade,Near miss,Supervision,Closed,—,HSE,,
+INC-100136,2025-12-01,Shawinigan,Machine guarding,Near miss,Procédure,In progress,Scierie,RH,,2025-12-14
+INC-100137,2025-09-24,La Tuque,Glissade,Near miss,Équipement,In progress,Expédition,Maintenance,,2025-10-09
+INC-100138,2025-09-26,La Tuque,Véhicule,Medical,Supervision,Closed,Expédition,HSE,,2025-10-30
+INC-100139,2025-12-24,Shawinigan,Énergie (LOTO),Near miss,Formation,In progress,—,Qualité,,2026-02-02
+INC-100140,2026-01-18,Shawinigan,Machine guarding,Near miss,Environnement,Closed,Scierie,HSE,,
+INC-100141,2025-10-30,Shawinigan,Manutention,First aid,Équipement,In progress,Maintenance,Maintenance,,2025-12-04
+INC-100142,2026-01-17,La Tuque,Glissade,First aid,Environnement,Closed,Scierie,HSE,,
+INC-100143,2025-12-13,La Tuque,Manutention,Near miss,Équipement,Closed,Scierie,Superviseur,,2026-01-14
+INC-100144,2025-11-20,Parent,Véhicule,Near miss,Environnement,In progress,Scierie,Superviseur,,2025-12-18
+INC-100145,2025-10-06,Rivière-aux-Rats,Manutention,Near miss,Facteurs humains,Closed,Scierie,RH,,
+INC-100146,2026-01-07,Shawinigan,Manutention,Medical,Facteurs humains,Closed,Yard,RH,,2026-01-17
+INC-100147,2025-10-31,Shawinigan,Véhicule,First aid,Facteurs humains,Open,Expédition,Superviseur,,2025-11-21
+INC-100148,2025-11-16,Parent,Chute d'objet,Near miss,Formation,Closed,Maintenance,HSE,,2025-12-30
+INC-100149,2026-01-03,Shawinigan,Énergie (LOTO),Near miss,Procédure,In progress,Expédition,Superviseur,,2026-02-09
+INC-100150,2025-10-09,Parent,Manutention,Near miss,Environnement,Open,Yard,Superviseur,,2025-10-19
+INC-100151,2025-10-09,La Tuque,Machine guarding,First aid,Procédure,Closed,Yard,Qualité,,2025-11-15
+INC-100152,2025-11-22,Parent,Manutention,First aid,Environnement,Closed,Maintenance,Maintenance,,2025-12-30
+INC-100153,2025-09-27,La Tuque,Machine guarding,Lost time,Équipement,Closed,Expédition,Superviseur,,
+INC-100154,2025-11-07,Rivière-aux-Rats,Véhicule,Near miss,Facteurs humains,Closed,Scierie,Superviseur,,
+INC-100155,2025-10-02,Shawinigan,Énergie (LOTO),Near miss,Équipement,Open,Yard,Maintenance,,2025-11-15
+INC-100156,2025-09-25,La Tuque,Véhicule,First aid,Environnement,Closed,Maintenance,HSE,,2025-10-20
+INC-100157,2025-11-11,La Tuque,Machine guarding,Medical,Supervision,Closed,—,RH,,
+INC-100158,2025-12-16,La Tuque,Machine guarding,First aid,Environnement,Closed,Expédition,Maintenance,,
+INC-100159,2026-01-01,La Tuque,Chute d'objet,Near miss,Supervision,Closed,Expédition,Superviseur,,
+INC-100160,2025-11-12,Rivière-aux-Rats,Machine guarding,Medical,Formation,Closed,Scierie,Maintenance,,
+INC-100161,2025-12-26,Rivière-aux-Rats,Machine guarding,Near miss,Supervision,In progress,Scierie,Superviseur,,2026-02-07
+INC-100162,2025-10-20,Shawinigan,Chute d'objet,Lost time,Formation,Closed,Expédition,HSE,,2025-11-23
+INC-100163,2025-09-29,Parent,Chute d'objet,Near miss,Facteurs humains,Closed,Expédition,Superviseur,,
+INC-100164,2025-12-20,Shawinigan,Véhicule,Near miss,Procédure,Closed,Expédition,HSE,,
+INC-100165,2025-11-13,Shawinigan,Machine guarding,Medical,Facteurs humains,Closed,Scierie,HSE,,
+INC-100166,2026-01-13,Shawinigan,Manutention,Near miss,Supervision,Closed,Scierie,Superviseur,,
+INC-100167,2025-12-28,La Tuque,Énergie (LOTO),Medical,Formation,Closed,Yard,RH,,
+INC-100168,2025-12-04,Parent,Machine guarding,First aid,Procédure,Open,Expédition,HSE,,2026-01-13
+INC-100169,2025-10-04,Shawinigan,Glissade,Near miss,Équipement,Closed,Expédition,Superviseur,,
+INC-100170,2025-09-24,Shawinigan,Glissade,Near miss,Procédure,In progress,Scierie,Qualité,,2025-10-10
+INC-100171,2025-11-03,La Tuque,Chute d'objet,First aid,Procédure,Closed,Expédition,RH,,2025-11-29
+INC-100172,2025-11-09,Shawinigan,Chute d'objet,Near miss,Équipement,In progress,Scierie,Qualité,,2025-12-23
+INC-100173,2025-11-11,Shawinigan,Énergie (LOTO),Lost time,Facteurs humains,In progress,Scierie,Maintenance,,2025-11-24
+INC-100174,2026-01-11,La Tuque,Véhicule,Medical,Équipement,Closed,Maintenance,Superviseur,,2026-02-08
+INC-100175,2025-12-04,La Tuque,Manutention,Near miss,Formation,Open,Yard,Superviseur,,2025-12-21
+INC-100176,2025-09-23,Parent,Chute d'objet,Near miss,Formation,In progress,Scierie,Maintenance,,2025-10-24
+INC-100177,2025-11-30,Parent,Glissade,Medical,Procédure,In progress,Scierie,Superviseur,,2025-12-27
+INC-100178,2025-12-24,La Tuque,Énergie (LOTO),Near miss,,Closed,Scierie,Superviseur,,2026-02-02
+INC-100179,2025-12-21,La Tuque,Énergie (LOTO),Near miss,Formation,In progress,Scierie,HSE,,2026-01-02
+INC-100180,2025-10-25,La Tuque,Chute d'objet,Near miss,Équipement,Closed,Yard,HSE,,2025-11-18
+INC-100181,2026-01-14,Parent,Glissade,Near miss,Formation,Open,Expédition,Superviseur,,2026-02-26
+INC-100182,2025-09-24,Parent,Véhicule,Near miss,Environnement,In progress,Yard,Maintenance,,2025-10-24
+INC-100183,2025-10-05,Parent,Manutention,First aid,Facteurs humains,Closed,Scierie,Superviseur,,
+INC-100184,2025-11-11,Parent,Chute d'objet,Medical,Procédure,Closed,Maintenance,HSE,,
+INC-100185,2025-11-23,Rivière-aux-Rats,Machine guarding,Medical,Procédure,Closed,Yard,RH,,
+INC-100186,2025-10-19,La Tuque,Manutention,Near miss,Formation,Closed,Scierie,HSE,,2025-12-01
+INC-100187,2025-11-14,Parent,Véhicule,Near miss,Formation,In progress,Maintenance,Qualité,,2025-12-02
+INC-100188,2025-11-22,Rivière-aux-Rats,Véhicule,Near miss,Procédure,Closed,Maintenance,Maintenance,,
+INC-100189,2025-12-11,La Tuque,Énergie (LOTO),Lost time,Supervision,Closed,Expédition,Superviseur,,2025-12-25
+INC-100190,2025-11-26,Shawinigan,Machine guarding,Near miss,Procédure,In progress,Expédition,Superviseur,,2025-12-12
+INC-100191,2025-10-20,Shawinigan,Chute d'objet,Near miss,Supervision,Closed,Yard,RH,,
+INC-100192,2026-01-12,Parent,Véhicule,Medical,Procédure,Closed,Expédition,HSE,,
+INC-100193,2026-01-15,Shawinigan,Chute d'objet,Near miss,Environnement,In progress,Scierie,HSE,,2026-01-31
+INC-100194,2025-10-24,Parent,Chute d'objet,Near miss,Équipement,Closed,Maintenance,Superviseur,,
+INC-100195,2025-12-05,Shawinigan,Glissade,First aid,Environnement,Open,Yard,HSE,,2026-01-01
+INC-100196,2025-10-14,Rivière-aux-Rats,Énergie (LOTO),Near miss,Environnement,Open,Scierie,Superviseur,,2025-11-10
+INC-100197,2026-01-15,La Tuque,Glissade,Medical,Formation,Closed,Maintenance,Superviseur,,2026-01-27
+INC-100198,2025-10-02,La Tuque,Manutention,Near miss,,In progress,Expédition,HSE,,2025-11-08
+INC-100199,2026-01-04,Parent,Machine guarding,Near miss,Supervision,Closed,Expédition,Qualité,,
+INC-100200,2025-11-30,Rivière-aux-Rats,Glissade,Near miss,,In progress,Yard,Maintenance,,2025-12-25
+INC-100201,2025-09-24,La Tuque,Manutention,First aid,Facteurs humains,Open,Expédition,HSE,,2025-11-05
+INC-100202,2026-01-05,Rivière-aux-Rats,Glissade,Near miss,Environnement,Closed,Maintenance,Maintenance,,2026-01-13
+INC-100203,2025-11-01,La Tuque,Manutention,Medical,Environnement,Closed,Maintenance,Superviseur,,2025-12-13
+INC-100204,2025-10-23,Parent,Glissade,Medical,Supervision,Open,Expédition,Maintenance,,2025-11-01
+INC-100205,2025-11-28,La Tuque,Machine guarding,Medical,Procédure,In progress,Scierie,Maintenance,,2025-12-19
+INC-100206,2026-01-09,Shawinigan,Glissade,Near miss,Environnement,Closed,Expédition,Qualité,,
+INC-100207,2025-11-17,Rivière-aux-Rats,Véhicule,Near miss,Formation,Closed,Expédition,HSE,,2025-12-07
+INC-100208,2025-11-27,Shawinigan,Chute d'objet,Near miss,Environnement,Closed,Expédition,Qualité,,
+INC-100209,2025-10-06,La Tuque,Glissade,Lost time,Équipement,Closed,Scierie,Superviseur,,
+INC-100210,2025-10-29,La Tuque,Manutention,First aid,Équipement,In progress,Scierie,HSE,,2025-11-20
+INC-100211,2025-12-08,La Tuque,Chute d'objet,Near miss,Formation,In progress,Yard,Superviseur,,2026-01-02
+INC-100212,2026-01-12,Rivière-aux-Rats,Glissade,First aid,Environnement,Open,Expédition,Superviseur,,2026-02-14
+INC-100213,2025-11-09,Shawinigan,Manutention,Medical,Procédure,In progress,Expédition,RH,,2025-12-06
+INC-100214,2025-12-16,Rivière-aux-Rats,Véhicule,Lost time,,Open,Yard,Superviseur,,2026-01-18
+INC-100215,2025-10-28,Parent,Machine guarding,First aid,Équipement,Open,Maintenance,HSE,,2025-11-18
+INC-100216,2025-10-07,Shawinigan,Véhicule,Medical,Supervision,In progress,Maintenance,Maintenance,,2025-11-06
+INC-100217,2025-12-07,La Tuque,Glissade,Medical,Équipement,Open,Yard,Superviseur,,2026-01-06
+INC-100218,2025-10-02,La Tuque,Manutention,Near miss,Procédure,In progress,Expédition,RH,,2025-10-28
+INC-100219,2025-11-17,Rivière-aux-Rats,Glissade,Near miss,Formation,Closed,Scierie,HSE,,2025-12-01
+INC-100220,2025-11-16,Shawinigan,Chute d'objet,First aid,Équipement,Closed,Scierie,RH,,
+INC-100221,2025-10-19,Parent,Manutention,Near miss,Équipement,Closed,Yard,RH,,2025-11-10
+INC-100222,2025-10-16,Parent,Énergie (LOTO),Near miss,Formation,Closed,Expédition,HSE,,2025-10-24
+INC-100223,2025-10-01,Rivière-aux-Rats,Chute d'objet,Lost time,Formation,Closed,Scierie,Superviseur,,
+INC-100224,2025-09-21,Shawinigan,Machine guarding,First aid,Facteurs humains,Closed,Scierie,HSE,,
+INC-100225,2025-12-31,Parent,Chute d'objet,Near miss,Équipement,In progress,Yard,Superviseur,,2026-02-03
+INC-100226,2025-11-30,Shawinigan,Énergie (LOTO),Medical,Procédure,Closed,Maintenance,HSE,,2026-01-04
+INC-100227,2025-09-28,Rivière-aux-Rats,Énergie (LOTO),Near miss,Environnement,In progress,Scierie,RH,,2025-11-09
+INC-100228,2025-12-13,Rivière-aux-Rats,Chute d'objet,Lost time,Facteurs humains,Closed,Expédition,HSE,,
+INC-100229,2026-01-18,Rivière-aux-Rats,Machine guarding,Medical,Équipement,Closed,Maintenance,Maintenance,,
+INC-100230,2025-11-10,Parent,Machine guarding,Near miss,Facteurs humains,Closed,Maintenance,Maintenance,,
+INC-100231,2025-10-20,Rivière-aux-Rats,Véhicule,Near miss,Formation,Closed,Scierie,Superviseur,,
+INC-100232,2025-10-21,Shawinigan,Énergie (LOTO),Near miss,Procédure,Closed,Yard,HSE,,2025-12-04
+INC-100233,2025-10-13,Parent,Chute d'objet,Medical,Facteurs humains,In progress,Expédition,Qualité,,2025-11-02
+INC-100234,2025-11-02,Shawinigan,Chute d'objet,Near miss,Facteurs humains,Closed,Expédition,HSE,,2025-11-23
+INC-100235,2026-01-02,Shawinigan,Véhicule,Near miss,Environnement,Open,Maintenance,HSE,,2026-02-12
+INC-100236,2025-10-09,La Tuque,Glissade,Medical,Équipement,Open,Expédition,Superviseur,,2025-11-14
+INC-100237,2025-11-29,Shawinigan,Manutention,First aid,,Open,Maintenance,Superviseur,,2025-12-11
+INC-100238,2025-10-09,Parent,Véhicule,First aid,,In progress,Maintenance,Superviseur,,2025-10-29
+INC-100239,2025-10-13,La Tuque,Chute d'objet,First aid,Facteurs humains,Closed,Scierie,HSE,,
+INC-100240,2025-09-24,Parent,Machine guarding,Near miss,Équipement,Open,Scierie,Superviseur,,2025-10-27
+INC-100241,2026-01-17,La Tuque,Énergie (LOTO),Near miss,Facteurs humains,In progress,Scierie,Maintenance,,2026-01-29
+INC-100242,2025-10-07,Parent,Manutention,Near miss,Équipement,Closed,Yard,Maintenance,,
+INC-100243,2025-11-04,La Tuque,Chute d'objet,Near miss,,Closed,Scierie,Superviseur,,
+INC-100244,2025-11-21,Rivière-aux-Rats,Manutention,Near miss,Supervision,Closed,Scierie,Superviseur,,2025-12-04
+INC-100245,2025-10-15,Shawinigan,Machine guarding,First aid,Facteurs humains,In progress,Yard,HSE,,2025-11-19
+INC-100246,2025-09-26,Shawinigan,Manutention,First aid,Formation,Open,Scierie,Superviseur,,2025-11-01
+INC-100247,2025-11-18,Shawinigan,Chute d'objet,First aid,Facteurs humains,Closed,Scierie,Maintenance,,
+INC-100248,2026-01-08,La Tuque,Énergie (LOTO),Near miss,Facteurs humains,Open,Maintenance,Superviseur,,2026-02-17
+INC-100249,2025-10-23,La Tuque,Chute d'objet,Near miss,Facteurs humains,Open,Expédition,Qualité,,2025-11-01
+INC-100250,2025-12-22,Rivière-aux-Rats,Véhicule,Medical,,Open,Maintenance,HSE,,2025-12-30
+INC-100251,2025-12-22,Shawinigan,Manutention,Near miss,Procédure,In progress,Maintenance,RH,,2026-02-04
+INC-100252,2025-12-26,Shawinigan,Glissade,Near miss,Environnement,Closed,Maintenance,Maintenance,,
+INC-100253,2025-12-26,La Tuque,Chute d'objet,Near miss,Facteurs humains,Closed,Scierie,RH,,
+INC-100254,2025-10-01,Rivière-aux-Rats,Chute d'objet,Medical,Équipement,Closed,Scierie,Qualité,,
+INC-100255,2025-12-06,Rivière-aux-Rats,Machine guarding,Near miss,Formation,Closed,Expédition,HSE,,2026-01-19
+INC-100256,2026-01-06,Parent,Chute d'objet,Near miss,Environnement,Closed,Expédition,Qualité,,
+INC-100257,2025-12-28,Parent,Machine guarding,Near miss,Formation,Closed,Yard,Superviseur,,
+INC-100258,2025-12-02,Rivière-aux-Rats,Chute d'objet,First aid,Environnement,In progress,Yard,Maintenance,,2025-12-30
+INC-100259,2025-12-08,Shawinigan,Véhicule,Medical,Procédure,Open,—,Qualité,,2026-01-13
+INC-100260,2025-12-12,Shawinigan,Machine guarding,First aid,Équipement,Open,Expédition,Superviseur,,2026-01-17
+INC-100261,2025-09-27,La Tuque,Glissade,Near miss,Équipement,Closed,Maintenance,Superviseur,,
+INC-100262,2025-10-07,Shawinigan,Machine guarding,Near miss,,Closed,Expédition,HSE,,
+INC-100263,2025-11-11,Parent,Chute d'objet,First aid,Procédure,Closed,Maintenance,Superviseur,,
+INC-100264,2025-09-22,Parent,Machine guarding,Lost time,Équipement,Open,Expédition,HSE,,2025-09-30
+INC-100265,2025-12-09,Rivière-aux-Rats,Manutention,Near miss,Environnement,Closed,Yard,Superviseur,,
+INC-100266,2026-01-02,Shawinigan,Machine guarding,First aid,Équipement,In progress,Scierie,Superviseur,,2026-02-09
+INC-100267,2025-12-17,La Tuque,Véhicule,Near miss,Facteurs humains,Closed,Maintenance,Qualité,,
+INC-100268,2026-01-08,Rivière-aux-Rats,Manutention,Near miss,Supervision,Closed,Yard,Maintenance,,
+INC-100269,2025-09-26,La Tuque,Véhicule,Near miss,Facteurs humains,Closed,Maintenance,Maintenance,,
+INC-100270,2025-12-23,Shawinigan,Énergie (LOTO),First aid,Équipement,Closed,Scierie,HSE,,2026-01-23
+INC-100271,2025-11-26,Parent,Énergie (LOTO),Lost time,Procédure,Closed,Maintenance,Superviseur,,
+INC-100272,2025-12-25,Shawinigan,Machine guarding,First aid,Procédure,Closed,Expédition,RH,,
+INC-100273,2025-09-23,Shawinigan,Manutention,Near miss,Environnement,Open,Scierie,HSE,,2025-10-04
+INC-100274,2025-12-31,La Tuque,Machine guarding,First aid,Procédure,Closed,—,Qualité,,
+INC-100275,2025-11-18,Shawinigan,Chute d'objet,Near miss,Supervision,In progress,Maintenance,Superviseur,,2025-12-07
+INC-100276,2025-09-26,Shawinigan,Véhicule,Near miss,Environnement,Open,Expédition,Superviseur,,2025-10-23
+INC-100277,2025-11-17,Shawinigan,Glissade,Near miss,Procédure,Open,Yard,Superviseur,,2025-12-25
+INC-100278,2025-10-03,Shawinigan,Énergie (LOTO),Near miss,Facteurs humains,In progress,Yard,Superviseur,,2025-10-20
+INC-100279,2025-10-03,Shawinigan,Chute d'objet,Near miss,Formation,In progress,Maintenance,Superviseur,,2025-10-26
+INC-100280,2025-10-18,Shawinigan,Manutention,Near miss,Supervision,Closed,Expédition,Superviseur,,2025-11-01
+INC-100281,2025-10-21,Rivière-aux-Rats,Véhicule,Near miss,Formation,Open,Maintenance,Maintenance,,2025-11-29
+INC-100282,2025-11-10,Parent,Chute d'objet,Near miss,Environnement,Open,Expédition,HSE,,2025-11-20
+INC-100283,2025-11-10,Shawinigan,Énergie (LOTO),Near miss,Équipement,Closed,Yard,HSE,,
+INC-100284,2025-10-11,Rivière-aux-Rats,Manutention,Medical,Équipement,In progress,Expédition,Superviseur,,2025-11-07
+INC-100285,2025-11-28,Rivière-aux-Rats,Chute d'objet,Medical,Formation,Closed,Expédition,HSE,,
+INC-100286,2025-09-27,Shawinigan,Énergie (LOTO),Near miss,Procédure,Open,Maintenance,Superviseur,,2025-10-27
+INC-100287,2025-10-05,Rivière-aux-Rats,Chute d'objet,First aid,Environnement,Open,Scierie,Superviseur,,2025-11-02
+INC-100288,2025-12-05,Parent,Chute d'objet,Medical,Supervision,In progress,Maintenance,Maintenance,,2025-12-12
+INC-100289,2025-11-30,Parent,Machine guarding,Near miss,Équipement,Closed,Yard,HSE,,2026-01-10
+INC-100290,2025-10-25,Parent,Énergie (LOTO),First aid,Formation,Open,Maintenance,Superviseur,,2025-11-10
+INC-100291,2025-09-30,La Tuque,Chute d'objet,Near miss,Environnement,Closed,Maintenance,Maintenance,,
+INC-100292,2026-01-07,La Tuque,Énergie (LOTO),First aid,Supervision,Closed,Scierie,Superviseur,,2026-02-10
+INC-100293,2026-01-10,Shawinigan,Glissade,Lost time,Environnement,Closed,Scierie,RH,,2026-02-22
+INC-100294,2025-12-20,Shawinigan,Chute d'objet,Near miss,Supervision,In progress,Yard,Maintenance,,2026-01-22
+INC-100295,2025-11-28,La Tuque,Glissade,Lost time,Facteurs humains,Open,Yard,HSE,,2025-12-20
+INC-100296,2025-12-30,Parent,Véhicule,First aid,Facteurs humains,Open,Expédition,Superviseur,,2026-01-07
+INC-100297,2025-11-17,Shawinigan,Glissade,First aid,Formation,In progress,Yard,Maintenance,,2025-12-22
+INC-100298,2025-11-15,Shawinigan,Manutention,First aid,Environnement,Closed,Yard,Superviseur,,2025-12-02
+INC-100299,2025-09-26,Rivière-aux-Rats,Manutention,Medical,Facteurs humains,Open,Yard,Maintenance,,2025-10-10
+INC-100300,2025-10-21,Shawinigan,Énergie (LOTO),Near miss,Équipement,Closed,Scierie,Qualité,,2025-11-23
+INC-100301,2025-12-19,Parent,Chute d'objet,First aid,Facteurs humains,Closed,Maintenance,Maintenance,,
+INC-100302,2025-10-16,Shawinigan,Manutention,Near miss,Équipement,Open,Expédition,Superviseur,,2025-10-26
+INC-100303,2025-10-14,Shawinigan,Véhicule,Near miss,Facteurs humains,Open,Expédition,RH,,2025-10-28
+INC-100304,2025-10-29,Rivière-aux-Rats,Manutention,First aid,Équipement,Closed,—,Superviseur,,
+INC-100305,2025-10-29,La Tuque,Énergie (LOTO),Near miss,Procédure,Closed,Expédition,HSE,,
+INC-100306,2025-12-12,Parent,Énergie (LOTO),Near miss,Procédure,In progress,Scierie,HSE,,2025-12-28
+INC-100307,2025-10-24,Rivière-aux-Rats,Machine guarding,First aid,Supervision,Closed,Yard,Superviseur,,2025-11-28
+INC-100308,2026-01-02,Parent,Véhicule,Medical,Environnement,Open,—,Qualité,,2026-01-13
+INC-100309,2025-11-04,La Tuque,Énergie (LOTO),First aid,Environnement,In progress,Yard,Maintenance,,2025-11-22
+INC-100310,2025-09-30,La Tuque,Énergie (LOTO),Near miss,Facteurs humains,Open,Maintenance,HSE,,2025-11-10
+INC-100311,2025-09-24,Shawinigan,Véhicule,First aid,Formation,Closed,Scierie,Qualité,,
+INC-100312,2025-12-14,Parent,Énergie (LOTO),Near miss,Équipement,Open,Expédition,Superviseur,,2026-01-24
+INC-100313,2025-12-10,Rivière-aux-Rats,Véhicule,First aid,Équipement,Open,Yard,HSE,,2025-12-29
+INC-100314,2025-11-05,Parent,Véhicule,First aid,Environnement,Closed,Scierie,Superviseur,,
+INC-100315,2025-12-02,Shawinigan,Manutention,First aid,Environnement,Closed,Yard,Superviseur,,2026-01-14
+INC-100316,2025-10-23,La Tuque,Véhicule,Near miss,Formation,Closed,Expédition,HSE,,2025-11-02
+INC-100317,2025-12-25,Parent,Véhicule,Near miss,Environnement,Closed,Maintenance,Maintenance,,
+INC-100318,2025-12-29,Rivière-aux-Rats,Véhicule,First aid,Équipement,Closed,Maintenance,Maintenance,,2026-01-19
+INC-100319,2026-01-12,Shawinigan,Véhicule,Near miss,Formation,Open,Scierie,Qualité,,2026-02-16
+INC-100320,2025-11-23,Parent,Chute d'objet,First aid,Formation,Closed,Yard,HSE,,
+INC-100321,2025-12-24,Rivière-aux-Rats,Chute d'objet,Near miss,Formation,Open,Expédition,Qualité,,2026-02-02
+INC-100322,2025-12-14,Shawinigan,Manutention,Near miss,Environnement,In progress,Expédition,Maintenance,,2026-01-09
+INC-100323,2025-10-01,Rivière-aux-Rats,Glissade,Near miss,Équipement,In progress,Maintenance,HSE,,2025-10-27
+INC-100324,2025-10-13,Shawinigan,Manutention,First aid,Équipement,Open,—,Superviseur,,2025-10-26
+INC-100325,2025-10-10,Shawinigan,Manutention,Medical,Facteurs humains,Open,Maintenance,Maintenance,,2025-10-26
+INC-100326,2025-11-08,La Tuque,Machine guarding,Medical,Facteurs humains,Closed,Yard,Superviseur,,
+INC-100327,2026-01-05,Parent,Machine guarding,Near miss,Équipement,Closed,Maintenance,HSE,,
+INC-100328,2025-10-21,La Tuque,Machine guarding,First aid,Environnement,In progress,Scierie,RH,,2025-11-12
+INC-100329,2025-11-07,Parent,Machine guarding,Near miss,Procédure,In progress,Scierie,HSE,,2025-12-05
+INC-100330,2025-10-01,La Tuque,Manutention,First aid,Équipement,Open,Scierie,Superviseur,,2025-10-30
+INC-100331,2025-11-22,Rivière-aux-Rats,Véhicule,Near miss,Équipement,Closed,Maintenance,Superviseur,,
+INC-100332,2025-12-29,La Tuque,Machine guarding,Near miss,Formation,Closed,Expédition,Qualité,,
+INC-100333,2025-11-08,Shawinigan,Glissade,Near miss,Formation,Closed,Expédition,Superviseur,,2025-12-05
+INC-100334,2025-11-25,Rivière-aux-Rats,Machine guarding,Near miss,Facteurs humains,Open,Scierie,Superviseur,,2025-12-06
+INC-100335,2025-10-31,Parent,Chute d'objet,First aid,Procédure,Closed,Expédition,Qualité,,
+INC-100336,2025-12-04,Parent,Manutention,First aid,Supervision,Closed,Expédition,Superviseur,,
+INC-100337,2025-12-13,Rivière-aux-Rats,Manutention,First aid,Supervision,In progress,Expédition,Maintenance,,2025-12-30
+INC-100338,2026-01-03,Parent,Machine guarding,Near miss,Environnement,Closed,Maintenance,HSE,,
+INC-100339,2025-09-25,La Tuque,Glissade,First aid,Formation,Closed,Expédition,Maintenance,,
+INC-100340,2025-10-20,La Tuque,Chute d'objet,Near miss,Formation,Closed,Scierie,Maintenance,,
+INC-100341,2025-11-24,Rivière-aux-Rats,Véhicule,First aid,Environnement,In progress,Yard,RH,,2025-12-15
+INC-100342,2025-12-21,Rivière-aux-Rats,Glissade,Near miss,Facteurs humains,Closed,Scierie,Superviseur,,
+INC-100343,2025-11-04,Shawinigan,Machine guarding,First aid,Équipement,Closed,Maintenance,HSE,,2025-12-01
+INC-100344,2025-11-30,La Tuque,Machine guarding,Near miss,Équipement,Open,Scierie,Maintenance,,2025-12-17
+INC-100345,2025-11-03,La Tuque,Glissade,Near miss,Procédure,In progress,Scierie,Qualité,,2025-11-16
+INC-100346,2026-01-08,Rivière-aux-Rats,Glissade,Near miss,Supervision,Open,Scierie,Superviseur,,2026-01-27
+INC-100347,2025-12-27,Rivière-aux-Rats,Chute d'objet,Near miss,Supervision,Closed,Yard,HSE,,
+INC-100348,2025-10-22,Shawinigan,Manutention,Near miss,Formation,Closed,Yard,HSE,,
+INC-100349,2026-01-11,La Tuque,Chute d'objet,First aid,Supervision,Open,Yard,Qualité,,2026-02-06
+INC-100350,2025-10-29,Rivière-aux-Rats,Énergie (LOTO),Medical,Supervision,Closed,Maintenance,HSE,,
+INC-100351,2025-11-30,Shawinigan,Machine guarding,Near miss,Formation,Closed,Scierie,HSE,,
+INC-100352,2026-01-18,Shawinigan,Machine guarding,Near miss,Procédure,Open,Scierie,HSE,,2026-02-21
+INC-100353,2025-10-19,Parent,Machine guarding,First aid,Équipement,Closed,Expédition,RH,,
+INC-100354,2025-10-27,Parent,Énergie (LOTO),Near miss,Facteurs humains,Closed,Maintenance,Superviseur,,
+INC-100355,2025-10-13,Parent,Machine guarding,Medical,Équipement,In progress,Expédition,Maintenance,,2025-11-11
+INC-100356,2025-10-03,La Tuque,Glissade,Near miss,Facteurs humains,Closed,Expédition,Maintenance,,
+INC-100357,2025-10-23,Rivière-aux-Rats,Énergie (LOTO),Near miss,Formation,Closed,—,Superviseur,,
+INC-100358,2025-10-10,Rivière-aux-Rats,Énergie (LOTO),Near miss,Supervision,Closed,Yard,Maintenance,,
+INC-100359,2026-01-05,Rivière-aux-Rats,Chute d'objet,Near miss,Environnement,Closed,Scierie,Superviseur,,2026-02-12
+INC-100360,2025-09-30,Shawinigan,Glissade,Near miss,Formation,Open,Expédition,Superviseur,,2025-10-28
+INC-100361,2025-10-01,Rivière-aux-Rats,Glissade,Near miss,Facteurs humains,Open,Scierie,Superviseur,,2025-10-16
+INC-100362,2025-10-27,Shawinigan,Manutention,First aid,Équipement,Closed,Expédition,HSE,,2025-11-30
+INC-100363,2025-10-14,La Tuque,Machine guarding,Lost time,Facteurs humains,Closed,Yard,Superviseur,,
+INC-100364,2025-10-22,Shawinigan,Machine guarding,Near miss,Facteurs humains,Closed,Yard,HSE,,
+INC-100365,2025-10-05,Rivière-aux-Rats,Chute d'objet,First aid,Facteurs humains,Closed,Expédition,HSE,,2025-11-17
+INC-100366,2025-10-04,Parent,Chute d'objet,Near miss,Procédure,Closed,Scierie,RH,,
+INC-100367,2025-11-17,Rivière-aux-Rats,Glissade,First aid,Procédure,Closed,Scierie,Superviseur,,
+INC-100368,2025-10-13,La Tuque,Chute d'objet,Near miss,Facteurs humains,Closed,Expédition,HSE,,
+INC-100369,2025-10-01,Shawinigan,Machine guarding,Near miss,Formation,In progress,Yard,Maintenance,,2025-10-14
+INC-100370,2025-12-14,Rivière-aux-Rats,Machine guarding,Medical,Procédure,In progress,—,Superviseur,,2026-01-13
+INC-100371,2026-01-13,La Tuque,Chute d'objet,First aid,Environnement,In progress,Scierie,HSE,,2026-01-28
+INC-100372,2025-12-29,Shawinigan,Chute d'objet,Near miss,Supervision,Closed,Yard,Superviseur,,2026-02-09
+INC-100373,2026-01-15,Parent,Énergie (LOTO),Near miss,Facteurs humains,Open,Yard,Maintenance,,2026-02-23
+INC-100374,2025-11-27,La Tuque,Véhicule,Medical,,Open,Scierie,HSE,,2025-12-26
+INC-100375,2026-01-16,Rivière-aux-Rats,Machine guarding,Lost time,Équipement,Open,Scierie,Qualité,,2026-02-02
+INC-100376,2025-12-18,La Tuque,Manutention,First aid,,Open,Expédition,Maintenance,,2026-01-10
+INC-100377,2025-12-19,Rivière-aux-Rats,Chute d'objet,Medical,Équipement,Closed,Yard,Superviseur,,2026-01-05
+INC-100378,2025-10-26,Shawinigan,Machine guarding,Lost time,Environnement,Closed,Yard,Qualité,,2025-11-27
+INC-100379,2025-12-20,La Tuque,Énergie (LOTO),First aid,Supervision,Closed,Yard,HSE,,
+INC-100380,2025-09-27,Shawinigan,Énergie (LOTO),First aid,Procédure,In progress,Maintenance,HSE,,2025-10-23
+INC-100381,2025-12-27,Rivière-aux-Rats,Glissade,Near miss,Procédure,Open,Expédition,Qualité,,2026-01-29
+INC-100382,2025-09-24,Parent,Chute d'objet,Near miss,Supervision,In progress,Scierie,Superviseur,,2025-10-13
+INC-100383,2025-11-11,La Tuque,Machine guarding,First aid,Formation,Closed,Maintenance,HSE,,
+INC-100384,2025-12-20,La Tuque,Chute d'objet,Medical,Facteurs humains,Closed,Maintenance,Superviseur,,
+INC-100385,2026-01-14,La Tuque,Machine guarding,Near miss,Formation,Closed,Yard,Maintenance,,
+INC-100386,2025-12-13,Parent,Chute d'objet,Near miss,Supervision,In progress,Yard,Maintenance,,2026-01-15
+INC-100387,2025-11-09,Shawinigan,Chute d'objet,Near miss,Supervision,Open,—,HSE,,2025-12-05
+INC-100388,2026-01-05,Rivière-aux-Rats,Glissade,First aid,Supervision,Closed,Scierie,HSE,,2026-02-16
+INC-100389,2025-12-30,La Tuque,Chute d'objet,Near miss,Formation,In progress,Expédition,Superviseur,,2026-01-09
+INC-100390,2026-01-05,Rivière-aux-Rats,Chute d'objet,First aid,,In progress,Scierie,HSE,,2026-02-03
+INC-100391,2025-10-29,Parent,Énergie (LOTO),Near miss,Procédure,In progress,Yard,HSE,,2025-11-27
+INC-100392,2026-01-08,Shawinigan,Machine guarding,First aid,Formation,Closed,Yard,Maintenance,,
+INC-100393,2026-01-16,Shawinigan,Machine guarding,First aid,Équipement,In progress,Yard,Superviseur,,2026-01-28
+INC-100394,2025-11-25,Shawinigan,Chute d'objet,Near miss,Procédure,Closed,Scierie,HSE,,
+INC-100395,2025-12-12,Rivière-aux-Rats,Manutention,Near miss,Environnement,In progress,Scierie,RH,,2026-01-01
+INC-100396,2025-11-11,La Tuque,Manutention,Near miss,Formation,Closed,Scierie,Superviseur,,
+INC-100397,2025-09-28,Rivière-aux-Rats,Glissade,First aid,Procédure,In progress,Scierie,RH,,2025-10-19
+INC-100398,2025-10-08,Parent,Glissade,Near miss,Environnement,In progress,Scierie,Maintenance,,2025-11-06
+INC-100399,2025-11-15,Shawinigan,Chute d'objet,Near miss,Supervision,Closed,Yard,Maintenance,,
+INC-100400,2025-11-02,La Tuque,Machine guarding,Near miss,Supervision,Closed,Scierie,Superviseur,,2025-11-12
+INC-100401,2025-10-13,Parent,Glissade,Near miss,Formation,Closed,—,Maintenance,,
+INC-100402,2025-11-27,Shawinigan,Énergie (LOTO),Medical,Facteurs humains,In progress,Yard,HSE,,2025-12-19
+INC-100403,2025-11-01,Rivière-aux-Rats,Manutention,Medical,Facteurs humains,Closed,Maintenance,HSE,,
+INC-100404,2025-12-24,La Tuque,Manutention,Medical,Facteurs humains,In progress,Scierie,RH,,2026-01-11
+INC-100405,2025-11-06,Shawinigan,Glissade,Medical,Procédure,Closed,Maintenance,HSE,,
+INC-100406,2025-12-21,Parent,Chute d'objet,First aid,Équipement,Closed,Scierie,Superviseur,,
+INC-100407,2025-12-27,Rivière-aux-Rats,Énergie (LOTO),Near miss,Supervision,Closed,Scierie,Maintenance,,
+INC-100408,2025-10-19,Rivière-aux-Rats,Chute d'objet,Medical,Environnement,Closed,Scierie,Superviseur,,2025-11-28
+INC-100409,2025-11-11,Rivière-aux-Rats,Chute d'objet,First aid,Formation,Closed,Expédition,Superviseur,,
+INC-100410,2025-12-04,Parent,Manutention,First aid,Procédure,Closed,Scierie,Qualité,,2025-12-25
+INC-100411,2026-01-14,Parent,Manutention,First aid,Facteurs humains,Open,Yard,HSE,,2026-02-23
+INC-100412,2025-12-21,La Tuque,Manutention,Medical,Procédure,Closed,Yard,HSE,,2026-01-28
+INC-100413,2025-10-14,Rivière-aux-Rats,Véhicule,Near miss,Supervision,Closed,Expédition,RH,,
+INC-100414,2025-11-23,Parent,Chute d'objet,First aid,Environnement,Open,Scierie,HSE,,2025-12-11
+INC-100415,2025-09-25,Parent,Chute d'objet,Near miss,Formation,Open,Yard,Superviseur,,2025-10-09
+INC-100416,2025-10-02,La Tuque,Énergie (LOTO),Near miss,Formation,Closed,Maintenance,RH,,
+INC-100417,2025-10-08,Rivière-aux-Rats,Énergie (LOTO),Near miss,Procédure,Closed,Expédition,Superviseur,,2025-10-24
+INC-100418,2026-01-17,Shawinigan,Machine guarding,Near miss,,Open,Maintenance,Qualité,,2026-02-16
+INC-100419,2026-01-12,Parent,Énergie (LOTO),Near miss,Environnement,Closed,Yard,RH,,
+INC-100420,2025-11-10,Parent,Véhicule,Near miss,Formation,In progress,Scierie,RH,,2025-12-19
+INC-100421,2025-12-09,Parent,Machine guarding,Near miss,Équipement,Closed,Scierie,HSE,,2025-12-28
+INC-100422,2025-10-09,La Tuque,Glissade,Medical,,Closed,Yard,HSE,,
+INC-100423,2025-12-11,Shawinigan,Chute d'objet,First aid,Équipement,In progress,—,Maintenance,,2025-12-20
+INC-100424,2025-12-31,Shawinigan,Véhicule,First aid,Formation,In progress,Scierie,RH,,2026-01-28
+INC-100425,2026-01-05,Rivière-aux-Rats,Machine guarding,Lost time,Facteurs humains,Open,Yard,HSE,,2026-01-17
+INC-100426,2025-12-13,La Tuque,Manutention,Near miss,Facteurs humains,Open,Expédition,HSE,,2026-01-14
+INC-100427,2025-11-04,Parent,Glissade,Near miss,Équipement,Closed,—,HSE,,2025-11-13
+INC-100428,2026-01-03,La Tuque,Énergie (LOTO),Near miss,Formation,Closed,Expédition,HSE,,
+INC-100429,2025-10-15,Shawinigan,Énergie (LOTO),Near miss,Équipement,Closed,Scierie,Superviseur,,
+INC-100430,2025-12-13,Shawinigan,Machine guarding,Lost time,Équipement,In progress,Yard,Superviseur,,2026-01-19
+INC-100431,2025-12-12,Parent,Machine guarding,Near miss,,Closed,Scierie,Maintenance,,2025-12-20
+INC-100432,2025-10-31,Parent,Énergie (LOTO),First aid,Procédure,In progress,Maintenance,HSE,,2025-11-28
+INC-100433,2025-10-07,Shawinigan,Glissade,Medical,Équipement,Closed,Expédition,HSE,,
+INC-100434,2025-11-27,La Tuque,Chute d'objet,Near miss,Procédure,Closed,—,HSE,,
+INC-100435,2025-10-15,Shawinigan,Chute d'objet,First aid,Équipement,Open,Expédition,HSE,,2025-10-26
+INC-100436,2025-12-13,Shawinigan,Énergie (LOTO),Near miss,Facteurs humains,Closed,Scierie,HSE,,2026-01-19
+INC-100437,2026-01-03,Parent,Glissade,Near miss,Procédure,Closed,Maintenance,Qualité,,
+INC-100438,2025-10-11,Shawinigan,Chute d'objet,Near miss,Procédure,Closed,Yard,Superviseur,,
+INC-100439,2025-10-18,Rivière-aux-Rats,Glissade,Near miss,Formation,Closed,Scierie,HSE,,
+INC-100440,2025-10-20,Shawinigan,Glissade,Near miss,Supervision,Closed,Yard,Maintenance,,2025-11-27
+INC-100441,2025-10-05,La Tuque,Véhicule,Near miss,Formation,Closed,Yard,Qualité,,2025-11-02
+INC-100442,2025-11-20,Rivière-aux-Rats,Énergie (LOTO),Lost time,Supervision,In progress,Yard,Maintenance,,2025-12-25
+INC-100443,2025-12-26,Parent,Énergie (LOTO),Near miss,Formation,Closed,Scierie,Maintenance,,2026-02-04
+INC-100444,2025-11-09,Shawinigan,Chute d'objet,Near miss,Procédure,Closed,Scierie,Superviseur,,
+INC-100445,2025-11-11,Shawinigan,Chute d'objet,Medical,Facteurs humains,Open,Maintenance,Superviseur,,2025-11-20
+INC-100446,2025-12-03,Parent,Véhicule,Near miss,Procédure,Closed,Yard,Superviseur,,
+INC-100447,2025-11-03,Rivière-aux-Rats,Énergie (LOTO),Lost time,Procédure,In progress,Yard,RH,,2025-11-16
+INC-100448,2025-12-18,Parent,Glissade,Medical,Environnement,Open,Maintenance,RH,,2026-01-08
+INC-100449,2025-11-06,Rivière-aux-Rats,Manutention,First aid,Formation,Open,Maintenance,Superviseur,,2025-12-14
+INC-100450,2025-10-15,Shawinigan,Glissade,Near miss,Environnement,Closed,Maintenance,RH,,2025-10-23
+INC-100451,2026-01-07,Rivière-aux-Rats,Machine guarding,Near miss,Environnement,In progress,Maintenance,Maintenance,,2026-01-19
+INC-100452,2025-11-25,Shawinigan,Manutention,Near miss,Facteurs humains,Open,Maintenance,Maintenance,,2026-01-02
+INC-100453,2025-10-31,Rivière-aux-Rats,Chute d'objet,Near miss,Formation,Open,Maintenance,HSE,,2025-11-11
+INC-100454,2026-01-12,Parent,Manutention,Near miss,Formation,In progress,Maintenance,HSE,,2026-01-29
+INC-100455,2025-11-04,Rivière-aux-Rats,Machine guarding,Near miss,Formation,Closed,Yard,HSE,,2025-12-05
+INC-100456,2025-10-01,Parent,Véhicule,Medical,Facteurs humains,Open,Yard,Qualité,,2025-10-12
+INC-100457,2025-10-12,Parent,Énergie (LOTO),Near miss,Équipement,In progress,Maintenance,RH,,2025-10-21
+INC-100458,2025-10-28,La Tuque,Glissade,Lost time,Supervision,Closed,Yard,RH,,
+INC-100459,2025-10-14,La Tuque,Chute d'objet,First aid,Environnement,Open,Scierie,RH,,2025-10-26
+INC-100460,2025-12-06,Parent,Véhicule,Near miss,Facteurs humains,In progress,Scierie,RH,,2025-12-23
+INC-100461,2025-12-10,Parent,Manutention,First aid,Facteurs humains,Closed,Scierie,Superviseur,,2025-12-28
+INC-100462,2026-01-08,Rivière-aux-Rats,Chute d'objet,Near miss,Facteurs humains,Closed,Expédition,Maintenance,,
+INC-100463,2025-10-24,Parent,Machine guarding,Near miss,Supervision,Closed,Maintenance,HSE,,2025-11-13
+INC-100464,2025-12-12,La Tuque,Chute d'objet,Medical,Équipement,Open,Scierie,Maintenance,,2025-12-22
+INC-100465,2025-10-06,Parent,Glissade,Near miss,Supervision,Closed,Scierie,HSE,,
+INC-100466,2025-11-24,Rivière-aux-Rats,Véhicule,Near miss,Facteurs humains,In progress,Expédition,Qualité,,2025-12-12
+INC-100467,2025-10-03,Shawinigan,Glissade,Near miss,Équipement,Open,Maintenance,RH,,2025-11-07
+INC-100468,2026-01-02,Rivière-aux-Rats,Machine guarding,First aid,Facteurs humains,In progress,Scierie,HSE,,2026-01-13
+INC-100469,2025-12-30,Parent,Manutention,Near miss,Équipement,Closed,Expédition,Maintenance,,
+INC-100470,2025-12-08,Parent,Chute d'objet,Near miss,Environnement,Closed,Maintenance,RH,,
+INC-100471,2026-01-15,Parent,Énergie (LOTO),First aid,Équipement,In progress,—,HSE,,2026-02-20
+INC-100472,2025-11-20,Shawinigan,Énergie (LOTO),Near miss,Équipement,Open,Maintenance,Superviseur,,2025-12-06
+INC-100473,2025-11-01,Parent,Véhicule,First aid,Formation,Closed,Expédition,Superviseur,,
+INC-100474,2025-10-31,La Tuque,Véhicule,Near miss,Environnement,Closed,Maintenance,Maintenance,,
+INC-100475,2025-12-24,Rivière-aux-Rats,Énergie (LOTO),Near miss,,Closed,Maintenance,RH,,
+INC-100476,2025-12-30,Shawinigan,Machine guarding,Near miss,Équipement,Open,Expédition,Maintenance,,2026-01-24
+INC-100477,2025-11-12,Shawinigan,Manutention,First aid,Procédure,Closed,Yard,HSE,,
+INC-100478,2025-11-04,Parent,Machine guarding,Lost time,Facteurs humains,Closed,Scierie,Superviseur,,
+INC-100479,2025-09-27,Shawinigan,Manutention,First aid,Formation,In progress,Maintenance,Superviseur,,2025-11-07
+INC-100480,2025-10-03,Shawinigan,Machine guarding,Near miss,Facteurs humains,In progress,Yard,HSE,,2025-10-27
+INC-100481,2025-12-04,Parent,Glissade,Near miss,Environnement,Open,Expédition,HSE,,2026-01-16
+INC-100482,2025-12-30,Parent,Énergie (LOTO),Near miss,Supervision,In progress,Maintenance,Superviseur,,2026-01-31
+INC-100483,2025-12-19,Parent,Chute d'objet,Near miss,Environnement,Open,Expédition,HSE,,2026-01-02
+INC-100484,2025-10-05,Parent,Manutention,Near miss,Procédure,In progress,Scierie,HSE,,2025-11-14
+INC-100485,2025-11-25,Shawinigan,Glissade,Near miss,Formation,Closed,Scierie,Maintenance,,
+INC-100486,2025-09-21,Parent,Véhicule,Lost time,Formation,Open,Expédition,Qualité,,2025-10-11
+INC-100487,2025-11-01,Parent,Machine guarding,First aid,Supervision,Closed,Scierie,Superviseur,,
+INC-100488,2025-11-08,Shawinigan,Chute d'objet,Medical,Supervision,Closed,Expédition,Maintenance,,
+INC-100489,2026-01-06,Rivière-aux-Rats,Machine guarding,First aid,Équipement,In progress,Scierie,Maintenance,,2026-01-18
+INC-100490,2025-11-09,La Tuque,Glissade,Near miss,Supervision,Closed,Scierie,Maintenance,,
+INC-100491,2025-12-04,La Tuque,Chute d'objet,Near miss,Environnement,Open,Scierie,Maintenance,,2025-12-27
+INC-100492,2025-10-09,La Tuque,Manutention,Near miss,Formation,Closed,Yard,HSE,,
+INC-100493,2026-01-02,Shawinigan,Énergie (LOTO),Near miss,Procédure,Closed,Scierie,RH,,
+INC-100494,2025-12-26,La Tuque,Énergie (LOTO),Near miss,Supervision,Closed,Yard,HSE,,
+INC-100495,2025-10-31,Parent,Énergie (LOTO),First aid,Supervision,In progress,Expédition,HSE,,2025-11-07
+INC-100496,2025-10-29,Rivière-aux-Rats,Manutention,Near miss,Facteurs humains,Closed,—,Superviseur,,
+INC-100497,2025-10-11,Parent,Chute d'objet,Near miss,Procédure,Closed,Yard,Superviseur,,
+INC-100498,2025-11-17,La Tuque,Énergie (LOTO),Near miss,Environnement,Closed,Yard,Maintenance,,
+INC-100499,2025-12-04,La Tuque,Machine guarding,First aid,Équipement,Closed,Yard,HSE,,
